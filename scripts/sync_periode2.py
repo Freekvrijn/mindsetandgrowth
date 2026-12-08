@@ -62,6 +62,23 @@ KNOWN = {
   'note': 'Dit is een motivatiebrief voor de schoolopdracht. Er is geen sollicitatie verstuurd.',
   'sources': [('AI Mindset & Growth week 13.pdf', 13)],
  },
+ 'p2, week 5 - opdracht 2 (Mijn leerdoelen Hok-Studio).docx': {
+  'id': 'week-15-leerdoelen-hok-studio',
+  'title': 'Mijn leerdoelen voor Hok-Studio',
+  'week': 15,
+  'status': 'Uitgewerkt',
+  'summary': 'Twee UNESCO-leerdoelen over prijzen en de controle van offertes.',
+  'sources': [('AI Mindset & Growth week 15_.pdf', 5), ('AI Mindset & Growth week 15_.pdf', 9)],
+ },
+ 'p2, week 5 - opdracht 3 (Feedback op mijn ontwikkeling invulversie).docx': {
+  'id': 'week-15-feedback-ontwikkeling',
+  'title': 'Feedback op mijn ontwikkeling',
+  'week': 15,
+  'status': 'Nog invullen',
+  'summary': 'Mijn reflectie op het duogesprek en een aangescherpt leerdoel of actiepunt.',
+  'note': 'De reflectie wordt afgerond met de feedback uit het gesprek en de foto van de flipover.',
+  'sources': [('AI Mindset & Growth week 15_.pdf', 10), ('AI Mindset & Growth week 15_.pdf', 12)],
+ },
 }
 
 def slug(text):
