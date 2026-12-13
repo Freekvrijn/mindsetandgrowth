@@ -62,6 +62,15 @@ KNOWN = {
   'note': 'Dit is een motivatiebrief voor de schoolopdracht. Er is geen sollicitatie verstuurd.',
   'sources': [('AI Mindset & Growth week 13.pdf', 13)],
  },
+ 'p2, week 5 - opdracht 1 (Intake en samenvatting Kippenhuis Hok-Studio).docx': {
+  'id': 'week-15-intake-hok-studio',
+  'title': 'Intake en samenvatting Kippenhuis Hok-Studio',
+  'week': 15,
+  'status': 'Concept',
+  'summary': 'Groepsintake voor de eigen case: van klantvraag tot conceptofferte.',
+  'note': 'Dit is groepswerk en nog een concept. Aannames en punten om te onderzoeken staan erbij en zijn nog niet gecontroleerd. De praatplaat staat als pdf in mijn gebundelde portfolio.',
+  'sources': [('AI Mindset & Growth week 15_.pdf', 7)],
+ },
  'p2, week 5 - opdracht 2 (Mijn leerdoelen Hok-Studio).docx': {
   'id': 'week-15-leerdoelen-hok-studio',
   'title': 'Mijn leerdoelen voor Hok-Studio',
@@ -78,6 +87,15 @@ KNOWN = {
   'summary': 'Reflectie op de feedback van Jorn en een aangescherpte oefenactie voor Hok-Studio.',
   'note': 'De gedigitaliseerde notities staan onder de reflectie. De oorspronkelijke foto staat in de Word-download.',
   'sources': [('AI Mindset & Growth week 15_.pdf', 10), ('AI Mindset & Growth week 15_.pdf', 12)],
+ },
+ 'p2, week 5 - huiswerk (Bewijs bij mijn leerdoelen).docx': {
+  'id': 'week-15-bewijs-leerdoelen',
+  'title': 'Bewijs bij mijn leerdoelen',
+  'week': 15,
+  'status': 'Concept',
+  'summary': 'Bewijs, conclusie en een ontwikkelactie per leerdoel, met de demo van Hok-Studio.',
+  'note': 'Leerdoel 1 is uitgewerkt. Bij leerdoel 2 ontbreekt de test met een groepsgenoot nog, dus de conclusie is voorlopig. De screenshots staan in de Word-download.',
+  'sources': [('AI Mindset & Growth week 15_.pdf', 13)],
  },
 }
 
@@ -119,7 +137,12 @@ def sync(source):
   entry['sources'] = [{'name': name, 'url': f'portfolio/periode-2/presentaties/{name}', 'page': page}
                       for name, page in entry['sources']]
   entries.append(entry)
- for presentation in sorted(source.glob('*.pdf')):
+ # Binnen een week komt het huiswerk na de opdrachten.
+ first_seen = {}
+ for index, entry in enumerate(entries):
+  first_seen.setdefault(entry['week'], index)
+ entries.sort(key=lambda entry: (first_seen[entry['week']], 'huiswerk' in entry['name'].lower()))
+ for presentation in sorted(source.glob('AI Mindset & Growth*.pdf')):
   shutil.copy2(presentation, lessons / presentation.name)
  for entry in entries:
   for ref in entry['sources']:
@@ -136,7 +159,7 @@ def sync(source):
   index = re.sub(r'((?:src|href)="' + re.escape(relative) + r')(?:\?v=[^"\s]*)?"',
                  lambda m: m[1] + '?v=' + version + '"', index)
  index_file.write_text(index)
- print(f'Periode 2 bijgewerkt: {len(entries)} Word-bestanden en {len(list(source.glob("*.pdf")))} lespresentaties gesynchroniseerd.')
+ print(f'Periode 2 bijgewerkt: {len(entries)} Word-bestanden en {len(list(source.glob("AI Mindset & Growth*.pdf")))} lespresentaties gesynchroniseerd.')
 
 if __name__ == '__main__':
  sync(Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_SOURCE)
