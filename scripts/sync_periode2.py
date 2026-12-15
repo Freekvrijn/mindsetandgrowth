@@ -88,6 +88,15 @@ KNOWN = {
   'note': 'De gedigitaliseerde notities staan onder de reflectie. De oorspronkelijke foto staat in de Word-download.',
   'sources': [('AI Mindset & Growth week 15_.pdf', 10), ('AI Mindset & Growth week 15_.pdf', 12)],
  },
+ 'p2, week 15 - Bewijsstukken Hok-Studio - Freek van Rijn.docx': {
+  'id': 'week-15-bewijsstukken-hok-studio',
+  'title': 'Bewijsstukken Hok-Studio',
+  'week': 15,
+  'status': 'Uitgewerkt',
+  'summary': 'Drie 3D-prototypes, de keuze voor Jorns versie, Gemini, prijstests en offertecontrole.',
+  'note': 'De schermafbeeldingen staan in de Word-download. De test met een groepsgenoot staat nog open.',
+  'sources': [('AI Mindset & Growth week 15_.pdf', 7), ('AI Mindset & Growth week 15_.pdf', 13)],
+ },
  'p2, week 5 - huiswerk (Bewijs bij mijn leerdoelen).docx': {
   'id': 'week-15-bewijs-leerdoelen',
   'title': 'Bewijs bij mijn leerdoelen',
