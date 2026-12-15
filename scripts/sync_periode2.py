@@ -28,10 +28,11 @@ KNOWN = {
   'status': 'Uitgewerkt', 'summary': 'Een praktijkvoorbeeld over AI en productinformatie voor webshops.',
   'sources': [('AI Mindset & Growth week 12.pdf', 19)],
  },
- '04 Reflectie Alexandra invulversie.docx': {
-  'id': 'feedback-alexandra', 'title': 'TikTok 2.0. Voorstel en aanscherping', 'week': 14,
-  'status': 'Deels uitgewerkt', 'summary': 'Een aanscherping van mijn Perspective Mix uit periode 1.',
-  'note': 'Het eigen voorstel is uitgewerkt. Feedback van Alexandra op de groepspitch is niet opgenomen.',
+ '04 Week 14 Reflectie en aangescherpt advies Perspective Mix.docx': {
+  'id': 'feedback-alexandra', 'title': 'Perspective Mix. Reflectie en aangescherpt advies', 'week': 14,
+  'status': 'Uitgewerkt', 'summary': 'De groepspitch, feedback van Alexandra en een aangescherpte proef met adverteerders.',
+  'note': 'De acht dia’s staan in de Word-download. De originele groepspitch is ook als PowerPoint beschikbaar.',
+  'attachments': ['04 Week 14 Groepspitch TikTok Perspective Mix.pptx'],
   'sources': [('AI Mindset & Growth week 14.pdf', 3), ('AI Mindset & Growth week 14.pdf', 5)],
  },
  '05 Week 13 Mijn toegevoegde waarde concept.docx': {
@@ -141,6 +142,8 @@ def sync(source):
    raise SystemExit(f'Dubbele opdracht-id: {entry["id"]}')
   used_ids.add(entry['id'])
   shutil.copy2(document, downloads / document.name)
+  for attachment in entry.pop('attachments', []):
+   shutil.copy2(document.with_name(attachment), downloads / attachment)
   entry.update({'name': document.name, 'url': f'portfolio/periode-2/opdrachten/{document.name}',
                 'html': html, 'sha256': sha256(document.read_bytes()).hexdigest()})
   entry['sources'] = [{'name': name, 'url': f'portfolio/periode-2/presentaties/{name}', 'page': page}
