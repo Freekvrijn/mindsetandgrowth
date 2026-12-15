@@ -37,14 +37,14 @@ KNOWN = {
  },
  '05 Week 13 Mijn toegevoegde waarde concept.docx': {
   'id': 'week-13-profiel', 'title': 'Mijn toegevoegde waarde', 'week': 13,
-  'status': 'Feedback nog nodig', 'summary': 'Een profieltekst met LeadFocus als concreet voorbeeld.',
-  'note': 'De profieltekst is aangescherpt met oefenfeedback. De reactie van een medestudent staat open.',
+  'status': 'Uitgewerkt', 'summary': 'Een profieltekst met LeadFocus als concreet voorbeeld.',
+  'note': 'De profieltekst is aangescherpt op basis van de feedback van Sjoerd de Bruijn.',
   'sources': [('AI Mindset & Growth week 13.pdf', 10)],
  },
  '06 Week 13 LinkedIn profiel en post concept.docx': {
   'id': 'week-13-linkedin', 'title': 'LinkedIn profiel en post', 'week': 13,
-  'status': 'Teksten voorbereid', 'summary': 'Kopregel, Info, projectomschrijving en een post over de minor.',
-  'note': 'De teksten en een vergelijking van de kopregels zijn uitgewerkt als concept. Screenshots van LinkedIn ontbreken.',
+  'status': 'Uitgewerkt', 'summary': 'Kopregel, Info, projectomschrijving en een post over de minor.',
+  'note': 'Afgerond als concept, met een vergelijking van de kopregels en reflectie op de keuzes.',
   'sources': [('AI Mindset & Growth week 13.pdf', 11)],
  },
  '07 Week 13 CV Freek van Rijn.docx': {
