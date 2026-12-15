@@ -19,9 +19,14 @@ KNOWN = {
  },
  '02 Individuele opdrachten les 2.docx': {
   'id': 'vacatures', 'title': 'Vacatures en individuele reflecties', 'week': 12,
-  'status': 'Individueel uitgewerkt', 'summary': 'Vijf vacatures, mijn indeling, twee analyses en mijn reflecties.',
-  'note': 'Mijn indeling en conclusie gaan over mijn vijf vacatures. Het gezamenlijke whiteboard en de duoconclusie ontbreken.',
-  'sources': [('AI Mindset & Growth week 12.pdf', 15), ('AI Mindset & Growth week 12.pdf', 16), ('AI Mindset & Growth week 12.pdf', 17)],
+  'status': 'Uitgewerkt', 'summary': 'Vijf vacatures, twee analyses en mijn reflecties.',
+  'note': 'Met Thijmen heb ik MailBlue en Social Deal gekozen. Het gezamenlijke whiteboard en de conclusie staan apart.',
+  'sources': [('AI Mindset & Growth week 12.pdf', 15), ('AI Mindset & Growth week 12.pdf', 17)],
+ },
+ '02 Week 12 Vacatures clusteren - Freek en Thijmen.docx': {
+  'id': 'week-12-vacatures-clusteren', 'title': 'Vacatures clusteren met Thijmen', 'week': 12,
+  'status': 'Uitgewerkt', 'summary': 'Duo-whiteboard met vier clusters en een conclusie over tien vacatures.',
+  'sources': [('AI Mindset & Growth week 12.pdf', 16)],
  },
  '03 Huiswerk AI in de praktijk.docx': {
   'id': 'ai-in-de-praktijk', 'title': 'AI in de praktijk bij Carrefour', 'week': 12,
