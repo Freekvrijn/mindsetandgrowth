@@ -38,7 +38,7 @@ KNOWN = {
  '05 Week 13 Mijn toegevoegde waarde concept.docx': {
   'id': 'week-13-profiel', 'title': 'Mijn toegevoegde waarde', 'week': 13,
   'status': 'Feedback nog nodig', 'summary': 'Een profieltekst met LeadFocus als concreet voorbeeld.',
-  'note': 'De profieltekst en reflectie staan erbij. Feedback van een medestudent is nog niet vastgelegd.',
+  'note': 'De profieltekst is aangescherpt met oefenfeedback. De reactie van een medestudent staat open.',
   'sources': [('AI Mindset & Growth week 13.pdf', 10)],
  },
  '06 Week 13 LinkedIn profiel en post concept.docx': {
